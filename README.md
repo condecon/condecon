@@ -47,7 +47,7 @@ I'm passionate about understanding the mind through data-driven research. As a g
 ## 📫 Get in Touch
 
 - [LinkedIn](www.linkedin.com/in/jonas-engicht)
-- [ResearchGate] (https://www.researchgate.net/profile/Jonas-Engich)
+- [ResearchGate](https://www.researchgate.net/profile/Jonas-Engich)
 - [Email](mailto:jonas.engicht@uni-jena.de)  
 
 ---
