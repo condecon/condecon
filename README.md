@@ -1,4 +1,4 @@
-# Hi there, I'm condecon 👋
+# Hi there 👋
 
 🎓 **MSc Student in Cognitive Psychology & Cognitive Neuroscience**  
 🔬 **Research Assistant at the Psychological Methods Division**  
